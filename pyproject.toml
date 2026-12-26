@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cod-order-check"
+version = "0.1.0"
+description = "Score cash-on-delivery orders before dispatch: SHIP, CONFIRM FIRST, or HOLD - with a ready WhatsApp confirmation message."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["cod", "cash-on-delivery", "ecommerce", "pakistan", "whatsapp", "agent-skill"]
+
+[project.scripts]
+cod-order-check = "cod_order_check.cli:main"
+
+[tool.setuptools]
+packages = ["cod_order_check"]

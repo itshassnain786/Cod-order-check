@@ -1,0 +1,8 @@
+order_id,name,phone,address,city,product,amount,quantity,confirmed,previous_refusals,previous_delivered,order_time
+1001,Ayesha Khan,0300-1234567,"House 12, Street 4, Block C, Gulberg III",Lahore,Jhumka Earrings,2450,1,yes,0,3,14:20
+1002,Ali,0321-9876543,"near masjid",Karachi,Bracelet,1800,1,,0,0,23:45
+1003,test,0300123,"abc",,Necklace Set,15000,5,,1,0,02:10
+1004,Fatima Noor,+92 333 5551234,"Flat 8, Building 21, Clifton Block 5",Karachi,Necklace,4200,1,,0,0,11:05
+1005,Usman Tariq,0345-1112223,"House 9, Mohalla Islam Nagar",Faisalabad,Bracelet,3200,2,,0,0,16:40
+1006,Usman Tariq,03451112223,"House 9, Mohalla Islam Nagar",Faisalabad,Jhumka Earrings,2900,1,,0,0,16:55
+1007,Usman Tariq,0092 345 1112223,"House 9, Mohalla Islam Nagar",Faisalabad,Necklace,6100,1,no,0,0,17:10
